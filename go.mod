@@ -1,6 +1,6 @@
 module github.com/redhat-openshift-ecosystem/preflight-trigger
 
-go 1.26.5
+go 1.27.4
 
 require (
 	github.com/ProtonMail/gopenpgp/v2 v2.11.1
