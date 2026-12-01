@@ -47,8 +47,6 @@ type FlagsData struct {
 	PfltIndexImage          string   `json:"pflt-index-image" param:"PFLT_INDEX_IMAGE"`
 	PfltLogFile             string   `json:"pflt-log-file" param:"PFLT_LOG_FILE"`
 	PfltLogLevel            string   `json:"pflt-log-level" param:"PFLT_LOG_LEVEL"`
-	PfltNamespace           string   `json:"pflt-namespace" param:"PFLT_NAMESPACE"`
-	PfltServiceAccount      string   `json:"pflt-service-account" param:"PFLT_SERVICE_ACCOUNT"`
 	ReleaseImageRef         string   `json:"release-image-ref" param:"RELEASE_IMAGE_REF"`
 	TestAsset               string   `json:"test-asset" param:"TEST_ASSET"`
 	UseStdin                bool     `json:"use-stdin" param:"USE_STDIN"`
@@ -95,8 +93,6 @@ func init() {
 	flags.StringVarP(&CommandFlags.PfltIndexImage, "pflt-index-image", "", "", "Index image to use for preflight")
 	flags.StringVarP(&CommandFlags.PfltLogFile, "pflt-log-file", "", "", "Path to log file to use for preflight")
 	flags.StringVarP(&CommandFlags.PfltLogLevel, "pflt-log-level", "", pfltLogLevel, "Level of logging to use for preflight")
-	flags.StringVarP(&CommandFlags.PfltNamespace, "pflt-namespace", "", "", "Namespace to use for preflight")
-	flags.StringVarP(&CommandFlags.PfltServiceAccount, "pflt-service-account", "", "", "Service account to use for preflight")
 	flags.StringVarP(&CommandFlags.ReleaseImageRef, "release-image-ref", "", "", "Release image reference to use for preflight")
 	flags.StringVarP(&CommandFlags.TestAsset, "test-asset", "", "", "Test asset to use for preflight")
 }

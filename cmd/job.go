@@ -131,15 +131,13 @@ func jobRun(cmd *cobra.Command, args []string) {
 	}
 
 	multistageparams := map[string]string{
-		"PFLT_LOGLEVEL":       CommandFlags.PfltLogLevel,
-		"PFLT_LOGFILE":        CommandFlags.PfltLogFile,
-		"PFLT_ARTIFACTS":      CommandFlags.PfltArtifacts,
-		"PFLT_NAMESPACE":      CommandFlags.PfltNamespace,
-		"PFLT_SERVICEACCOUNT": CommandFlags.PfltServiceAccount,
-		"PFLT_INDEXIMAGE":     CommandFlags.PfltIndexImage,
-		"PFLT_DOCKERCONFIG":   CommandFlags.PfltDockerConfig,
-		"TEST_ASSET":          CommandFlags.TestAsset,
-		"ASSET_TYPE":          CommandFlags.AssetType,
+		"PFLT_LOGLEVEL":     CommandFlags.PfltLogLevel,
+		"PFLT_LOGFILE":      CommandFlags.PfltLogFile,
+		"PFLT_ARTIFACTS":    CommandFlags.PfltArtifacts,
+		"PFLT_INDEXIMAGE":   CommandFlags.PfltIndexImage,
+		"PFLT_DOCKERCONFIG": CommandFlags.PfltDockerConfig,
+		"TEST_ASSET":        CommandFlags.TestAsset,
+		"ASSET_TYPE":        CommandFlags.AssetType,
 	}
 	internal.AppendMultiStageParams(jobmanifest.Spec.PodSpec, multistageparams)
 	internal.SetInputHash(jobmanifest.Spec.PodSpec, CommandFlags.ClusterType, CommandFlags.OcpVersion)

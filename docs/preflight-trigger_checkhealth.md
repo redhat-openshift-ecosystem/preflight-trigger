@@ -39,8 +39,6 @@ preflight-trigger checkhealth [flags]
       --pflt-index-image string             Index image to use for preflight
       --pflt-log-file string                Path to log file to use for preflight
       --pflt-log-level string               Level of logging to use for preflight (default "trace")
-      --pflt-namespace string               Namespace to use for preflight
-      --pflt-service-account string         Service account to use for preflight
       --release-image-ref string            Release image reference to use for preflight
       --test-asset string                   Test asset to use for preflight
 ```
