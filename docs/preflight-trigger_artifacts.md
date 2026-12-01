@@ -15,9 +15,10 @@ preflight-trigger artifacts [flags]
 ### Options
 
 ```
-      --environment string   Set the environment to use; can be one of [common, preprod, prod] (default "common")
-  -h, --help                 help for artifacts
-      --untar                Untar the artifacts file
+      --artifacts-base-url string   Base URL to use when downloading artifacts (default "https://gcs.ci.openshift.org/gcs/test-platform-results-public/logs/")
+      --environment string          Set the environment to use; can be one of [common, preprod, prod] (default "common")
+  -h, --help                        help for artifacts
+      --untar                       Untar the artifacts file
 ```
 
 ### Options inherited from parent commands
@@ -39,8 +40,6 @@ preflight-trigger artifacts [flags]
       --pflt-index-image string             Index image to use for preflight
       --pflt-log-file string                Path to log file to use for preflight
       --pflt-log-level string               Level of logging to use for preflight (default "trace")
-      --pflt-namespace string               Namespace to use for preflight
-      --pflt-service-account string         Service account to use for preflight
       --release-image-ref string            Release image reference to use for preflight
       --test-asset string                   Test asset to use for preflight
 ```
