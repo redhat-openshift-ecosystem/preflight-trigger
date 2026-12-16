@@ -9,7 +9,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openshift/api v0.0.0-20260911190130-c1fd4253d254
-	github.com/spf13/afero v1.16.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
